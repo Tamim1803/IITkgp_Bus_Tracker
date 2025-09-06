@@ -1,0 +1,14 @@
+eventlet
+Flask
+gunicorn
+Flask-SQLAlchemy
+Flask-Login
+Flask-WTF
+WTForms
+googlemaps
+geopy
+pytz
+folium
+Flask-SocketIO
+Flask-Cors
+psycopg2
